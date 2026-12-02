@@ -9,8 +9,8 @@
             flex-wrap: wrap;
             margin-top: 200px;
             margin-left: 150px;
-            right:100px;
             gap: 10px;
+            margin-bottom: 100px;
         }
         .child {
             width: 25%;
