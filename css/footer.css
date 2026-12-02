@@ -1,17 +1,36 @@
 .footer {
     background-color: #91CB3E;
-            font-family: 'Jolly Lodger', sans-serif;
-            font-size: 2rem;
-            display: flex;
-            min-height: 5rem;
-            flex-direction: row-reverse;
-            align-items: center;
-            padding: 0 1rem;
-            top: 100;
-            left: 0;
-            z-index: 1000;
-            width: 100vw;
-            height: 10vh;
-            position: relative;
-    
+    font-family: 'Average Sans', sans-serif;
+    min-height: 15rem;
+    left: 0;
+    z-index: 1000;
+    width: 100vw;
+    height: 10vh;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    margin: 0;
+}
+.footer1, .footer2 {
+    width: 40vw;
+    height: auto;
+    display: flex;
+    margin: 15px;
+    flex-direction: column;
+}
+.footer a, .footer h2 {
+    text-decoration: none;
+    color: white;
+    font-size: 1.5rem;
+    margin: 10px;
+}
+.footer a h2 {
+    margin: 0;
+}
+.gtxt h1{
+    text-align: center;
+    color: white;
+    background-color: #91CB3E;
+    margin: 0;
+    font-family: 'Average Sans', sans-serif;
 }
